@@ -1,28 +1,74 @@
-\# AutoFishing 1.8 for Far Far West
+\# WestFishing 1.8 — Far Far West
 
 
 
-\*\*Requirements:\*\* Windows 10/11, 64-bit. .NET is already included in the build.
+Automated fishing tool for \*\*Far Far West\*\*.
 
 
 
-\## Quick Start
+> ⚠️ Use only in your own lobby. You are responsible for using this tool.
 
 
 
-1\. Close any previously opened WestFishing windows.
-
-2\. Extract the archive and run `WestFishing.exe`.
-
-3\. In the game, select the Russian interface and borderless windowed mode.
-
-4\. For the first test, use a resolution of \*\*1920×1080\*\* and the default interface scale.
-
-5\. In your own lobby, equip a fishing rod, aim it at the water, and press \*\*Ctrl+Shift+F9\*\* while the game window is focused.
+\## Requirements
 
 
 
-> The \*\*“Fish”\*\* prompt may not appear.
+\- Windows 10 or 11
+
+\- 64-bit operating system
+
+\- .NET is included in the build; no separate installation is required
+
+
+
+\## Installation
+
+
+
+1\. Close any previously opened \*\*WestFishing\*\* windows.
+
+2\. Extract the archive to any folder.
+
+3\. Run `WestFishing.exe`.
+
+
+
+\## Game Settings
+
+
+
+For correct operation, use the following settings:
+
+
+
+\- Set the game interface language to \*\*Russian\*\*
+
+\- Enable \*\*borderless windowed mode\*\*
+
+\- For the first test, use a resolution of \*\*1920×1080\*\*
+
+\- Use the \*\*default interface scale\*\*
+
+\- Disable any overlays displayed above the game window
+
+
+
+\## Usage
+
+
+
+1\. Join your own lobby.
+
+2\. Equip a fishing rod.
+
+3\. Aim it at the water.
+
+4\. Press \*\*Ctrl+Shift+F9\*\* while the game window is focused.
+
+
+
+The \*\*“Fish”\*\* prompt may not appear — this is normal.
 
 
 
@@ -30,17 +76,27 @@
 
 
 
-\- \*\*Ctrl+Shift+F9\*\* — starts auto-fishing.
+| Action | Result |
 
-\- Press \*\*Ctrl+Shift+F9\*\* again — stops auto-fishing.
+|---|---|
 
-\- If you switch to another application and remain there, the fishing loop also stops.
+| `Ctrl+Shift+F9` | Start auto-fishing |
 
-\- Two ascending notes indicate that auto-fishing has started.
+| `Ctrl+Shift+F9` again | Stop auto-fishing |
 
-\- Two descending notes indicate that auto-fishing has stopped.
+| Switch to another application | Stop the fishing loop |
 
-\- To close the program, close its console window.
+| Close the console window | Exit the program |
+
+
+
+Sound notifications:
+
+
+
+\- \*\*Two ascending notes\*\* — auto-fishing has started
+
+\- \*\*Two descending notes\*\* — auto-fishing has stopped
 
 
 
@@ -48,19 +104,25 @@
 
 
 
-The utility casts the line with the \*\*left mouse button\*\*, sets the hook when a bite occurs, and moves the cursor to follow the red or green ring.
+The tool:
 
 
 
-\- One second after a catch is confirmed, it presses the \*\*right mouse button\*\*.
+\- Casts the line using the \*\*left mouse button\*\*
 
-\- One second later, it casts again.
+\- Sets the hook when a bite is detected
 
-\- If the fish escapes, the utility waits one second and makes a new cast.
+\- Moves the cursor to follow the red or green ring
+
+\- Presses the \*\*right mouse button\*\* one second after a catch is confirmed
+
+\- Casts again one second later
+
+\- Waits one second and casts again if the fish escapes
 
 
 
-If the loop stops, the last line in the console shows the current stage.
+If the loop stops, the last line in the console displays the current stage.
 
 
 
@@ -68,21 +130,25 @@ If the loop stops, the last line in the console shows the current stage.
 
 
 
-\- \*\*A cast is visible, but there is no hookset:\*\*  
-
-&#x20; Make sure the game audio is played through the default Windows audio device. For the first test, reduce the volume of music and other applications.
+\### The cast is visible, but the hook is not set
 
 
 
-\- \*\*Prompts are not recognized:\*\*  
+\- Make sure the game audio is played through the default Windows audio device.
 
-&#x20; Check that:
+\- For the first test, reduce the volume of music and other applications.
 
-&#x20; - The game interface is set to Russian.
 
-&#x20; - The game uses borderless windowed mode.
 
-&#x20; - No overlays are displayed on top of the game.
+\### Prompts are not recognized
+
+
+
+\- Make sure the game interface language is set to \*\*Russian\*\*
+
+\- Make sure the game is running in \*\*borderless windowed mode\*\*
+
+\- Remove any overlays displayed above the game window
 
 
 
@@ -90,21 +156,21 @@ If the loop stops, the last line in the console shows the current stage.
 
 
 
-Screen and audio capture work only while auto-fishing is enabled.
+\- Screen and audio capture run \*\*only while auto-fishing is enabled\*\*
+
+\- Frames and audio are processed in memory
+
+\- The program does \*\*not\*\* save captured data to disk
+
+\- The program does \*\*not\*\* send captured data over the network
 
 
 
-Frames and audio are processed in memory. The program does not save them to disk and does not send them over the network.
+\## Testing Status
 
 
 
-\## Testing
+\- Prompt recognition has been tested using a game recording and an additional screenshot
 
-
-
-Prompt recognition has been tested on a game recording and an additional screenshot.
-
-
-
-Screen capture and mouse behavior in a running game still need to be confirmed on Windows.
+\- Screen capture and mouse behavior in a running game still need to be confirmed on Windows
 
